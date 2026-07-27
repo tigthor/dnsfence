@@ -1,0 +1,48 @@
+{
+  "name": "dnsfence",
+  "version": "0.1.0",
+  "description": "dns over https with dnssec validation, zero deps",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "dns",
+    "doh",
+    "dnssec",
+    "resolver",
+    "security"
+  ],
+  "author": "tigthor",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tigthor/dnsfence.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tigthor/dnsfence/issues"
+  },
+  "homepage": "https://github.com/tigthor/dnsfence#readme",
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0"
+  }
+}
